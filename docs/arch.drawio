@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="m6phiDB_jHeIBxxBi7_J">
-    <mxGraphModel dx="1309" dy="985" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
+    <mxGraphModel dx="1295" dy="940" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="4681" pageHeight="3300" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -15,7 +15,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="loss" vertex="1">
+        <mxCell id="dVGu2_0iNIgdl1JQTMkO-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;text-align: start;&quot;&gt;&lt;span style=&quot;text-align: center;&quot;&gt;losses&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="119" y="412" as="geometry" />
         </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-67" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-5">
@@ -27,7 +27,7 @@
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-31" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="optimization" vertex="1">
+        <mxCell id="dVGu2_0iNIgdl1JQTMkO-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="optimizers" vertex="1">
           <mxGeometry height="60" width="120" x="925" y="368" as="geometry" />
         </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-10" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-6">
@@ -90,18 +90,6 @@
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="optimizer.py" vertex="1">
           <mxGeometry height="60" width="120" x="841" y="530" as="geometry" />
         </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-39" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-35">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-41" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-37">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-43" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-36">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="gradient.py" vertex="1">
-          <mxGeometry height="60" width="120" x="830" y="654" as="geometry" />
-        </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-44" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-32">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
@@ -146,9 +134,6 @@
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="adam.py" vertex="1">
           <mxGeometry height="60" width="120" x="1023" y="749" as="geometry" />
         </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-42" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.006;entryY=0.569;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-38">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-50" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -182,14 +167,27 @@
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-59" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.46;entryY=0.971;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="dVGu2_0iNIgdl1JQTMkO-62" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-54">
+        <mxCell id="MjUuoaEe4OgFYVhQ-0-U-1" edge="1" parent="1" source="dVGu2_0iNIgdl1JQTMkO-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="dVGu2_0iNIgdl1JQTMkO-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="data.py" vertex="1">
-          <mxGeometry height="60" width="120" x="310" y="705" as="geometry" />
+          <mxGeometry height="60" width="120" x="453" y="194" as="geometry" />
         </mxCell>
         <mxCell id="dVGu2_0iNIgdl1JQTMkO-64" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Configs file explanation&lt;/h1&gt;&lt;p&gt;This file is connected almost all files, if I draw an arrow for each, the design looks like a ugly, and i do not want an ugly arch style. Sorry guys :|&lt;/p&gt;" vertex="1">
           <mxGeometry height="120" width="415" x="843" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="MjUuoaEe4OgFYVhQ-0-U-3" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1183.9" y="843" />
+              <mxPoint x="1183.9" y="545" />
+            </Array>
+            <mxPoint x="1144.0000000000002" y="843" as="sourcePoint" />
+            <mxPoint x="962" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MjUuoaEe4OgFYVhQ-0-U-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sgd.py" vertex="1">
+          <mxGeometry height="60" width="120" x="1023" y="813" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
