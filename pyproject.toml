@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ganch"
+version = "0.0.1"
+description = "A multilayer perceptron library built from scratch with NumPy"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Azamat E. Zakirovich" }]
+dependencies = ["numpy"]
+
+[project.urls]
+Homepage = "https://github.com/E-Zakirovich/ganch"
