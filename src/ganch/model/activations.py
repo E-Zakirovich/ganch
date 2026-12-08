@@ -17,6 +17,7 @@ class Activations:
     output layers for classification projects
     """
     def sigmoid(self, Z : np.ndarray) -> np.ndarray:
+        Z : np.ndarray = np.clip(Z, -500, 500)  # avoid bigger range
         result : np.ndarray = 1 / (1 + np.exp(-Z))
         return result
 
