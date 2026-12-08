@@ -21,12 +21,22 @@ from .data import batches
 
 
 def new_run_dir(save_dir : str = "runs") -> str:
-    """Creates runs/exp1, runs/exp2, ... and returns the new folder."""
-    os.makedirs(save_dir, exist_ok=True)
+    """
+    Creates runs/exp1, runs/exp2, ... and returns the new folder.
+    If save_dir can't be created (for example the script is started from a
+    read-only folder like /), it falls back to ~/ganch_runs and says so.
+    """
+    try:
+        os.makedirs(save_dir, exist_ok=True)
+    except OSError:
+        fallback = os.path.join(os.path.expanduser("~"), "ganch_runs")
+        print(f"Can't create '{os.path.abspath(save_dir)}' (no write permission). Saving to '{fallback}' instead.")
+        save_dir = fallback
+        os.makedirs(save_dir, exist_ok=True)
     n = 1
     while os.path.exists(os.path.join(save_dir, f"exp{n}")):
         n += 1
-    run_dir = os.path.join(save_dir, f"exp{n}")
+    run_dir = os.path.abspath(os.path.join(save_dir, f"exp{n}"))
     os.makedirs(os.path.join(run_dir, "weights"))
     return run_dir
 

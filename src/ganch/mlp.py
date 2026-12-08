@@ -53,6 +53,7 @@ class MLP:
         self.model = None # built in fit(), once the data shape is known
         self.preprocessor = None
         self.feature_names = None # DataFrame column names used in fit(), reused in predict()
+        self.run_dir = None # folder of the last fit(), e.g. /Users/you/project/runs/exp3
 
     # ---------- building ----------
 
@@ -82,6 +83,7 @@ class MLP:
         val_split   share of the data kept aside to pick the best epoch (0 = none)
         save_dir    where runs/expN is created; None = save nothing
         Returns the history dict (loss, val_loss and the metric per epoch).
+        After fit(), model.run_dir is the folder the weights were saved to.
         """
         X, y = to_arrays(data, target=target, y=y)
         if hasattr(data, "columns"): # remember which columns are features
@@ -103,6 +105,7 @@ class MLP:
         metric_name, metric = self._metric()
 
         run_dir = new_run_dir(save_dir) if save_dir is not None else None
+        self.run_dir = run_dir
         args = {"task": self.task, "hidden": self.hidden, "activation": self.activation,
                 "optimizer": self.optimizer_name, "lr": self.lr, "seed": self.seed,
                 "epochs": epochs, "batch_size": batch_size, "val_split": val_split,
