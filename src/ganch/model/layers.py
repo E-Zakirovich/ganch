@@ -17,6 +17,9 @@ class Layer:
         self.number_of_outputs : np.int_ = number_of_outputs # number of outputs for each neuron
         activations = Activations() # call activation functions from activation functions stored file
         self.function = function # key word for importing activation fucntions
+        valid_functions = ["relu", "sigmoid", "softmax", "linear"] # all supported activation functions
+        if function not in valid_functions: # stop early with a clear message instead of a confusing AttributeError
+            raise ValueError(f"Unknown activation '{function}'. Choose from: {', '.join(valid_functions)}")
         self.activation_function = getattr(activations, self.function) # calling the activation function here
         self.activation_function_derivative = getattr(activations, f"{self.function}_grad") # calling the activation functions grad methods
         self.weights= Initializers().he(number_of_inputs, number_of_outputs) if self.function == "relu" else Initializers().xavier(number_of_inputs, number_of_outputs) # initialize weights based on the type of activation functions and number of inputs and outputs
