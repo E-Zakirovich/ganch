@@ -190,4 +190,3 @@ src/ganch/
 ## License
  
 [MIT](https://github.com/E-Zakirovich/ganch/blob/main/LICENSE) © 2026 Azamat E. Zakirovich
- 
