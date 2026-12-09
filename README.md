@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/ganch)](https://pypi.org/project/ganch/)
 [![Python](https://img.shields.io/pypi/pyversions/ganch)](https://pypi.org/project/ganch/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/E-Zakirovich/ganch/blob/main/LICENSE)
 
 A multilayer perceptron (MLP) library built from scratch with NumPy.
 
@@ -28,13 +28,7 @@ models on tabular data, or read the code to see how a neural network really work
 pip install ganch
 ```
 
-> 🚧 The PyPI release is currently `0.0.1` (name reservation). Until `0.1.0` is out, install from source:
->
-> ```bash
-> git clone https://github.com/E-Zakirovich/ganch.git
-> cd ganch
-> pip install -e .
-> ```
+To use DataFrames, install pandas too (`pip install "ganch[pandas]"`). NumPy arrays work without it.
 
 ## Quick start
 
@@ -84,8 +78,13 @@ model.fit(X, y=y, epochs=30)       # X: (n_samples, n_features), y: labels
 ### Loading a saved model
 
 ```python
-model = MLP.load("runs/exp1/weights/best.npz")
-model.predict(new_data)
+import os
+
+model.fit(df, target="species")
+print(model.run_dir)               # full path of this run, e.g. /Users/you/project/runs/exp1
+
+best = MLP.load(os.path.join(model.run_dir, "weights", "best.npz"))
+best.predict(new_data)
 ```
 
 ## Tasks
@@ -117,6 +116,7 @@ The output layer and the loss are chosen for you from the task, so they always m
 Trains the model and returns the history (`loss`, `val_loss` and the metric per epoch).
 Pass a DataFrame with `target="column"`, or an array with `y=...`.
 `val_split=0` trains on all data; `save_dir=None` saves nothing.
+After `fit()`, `model.run_dir` holds the full path of the run folder.
 
 ### Other methods
 
@@ -129,7 +129,7 @@ Pass a DataFrame with `target="column"`, or an array with `y=...`.
 
 ## Training runs
 
-Every `fit()` creates a new folder:
+Every `fit()` creates a new folder in `./runs` (next run: `exp2`, `exp3`, ...):
 
 ```
 runs/
@@ -140,6 +140,12 @@ runs/
         ├── best.npz     the epoch with the lowest validation loss
         └── last.npz     the final epoch
 ```
+
+- `best.npz` is overwritten whenever a better epoch comes, so it always holds the single best one.
+- Each `.npz` file contains the weights, the settings and the preprocessing (scaling, class names), so a loaded model predicts real labels and values right away.
+- After training, `model.run_dir` is the full path of the run folder.
+- If the current folder can't be written to (for example a script started from `/`), ganch saves to `~/ganch_runs` instead and tells you.
+- `fit(..., save_dir="my_runs")` changes the folder; `save_dir=None` saves nothing.
 
 ## How it works
 
@@ -169,17 +175,18 @@ src/ganch/
 └── metrics/            accuracy, precision, recall, f1, MAE, MSE, RMSE, R²
 ```
 
-![ganch architecture](docs/arch.png)
+![ganch architecture](https://raw.githubusercontent.com/E-Zakirovich/ganch/main/docs/arch.png)
 
 ## Roadmap
 
 - [x] Dense layers, activations, initializers
 - [x] Losses and optimizers
 - [x] Preprocessing, training loop, saving and loading
+- [x] Released on PyPI (0.1.0)
 - [ ] Tests and examples
 - [ ] Regularization (L2, dropout), learning rate schedules, early stopping
 - [ ] Unsupervised learning (autoencoders)
 
 ## License
 
-[MIT](LICENSE) © 2026 Azamat E. Zakirovich
+[MIT](https://github.com/E-Zakirovich/ganch/blob/main/LICENSE) © 2026 Azamat E. Zakirovich
